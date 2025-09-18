@@ -1,0 +1,238 @@
+* {
+    margin:0 ;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "outfit" , sans-serif ;
+
+
+
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(https://c4.wallpaperflare.com/wallpaper/663/420/862/car-purple-retrowave-landscape-wallpaper-preview.jpg)
+    ; background-size: cover;
+    background-position: center;
+
+
+}
+
+.container {
+    width: 420px;
+    background: transparent;
+    border: 2px solid , rgba(255, 255, 255, .2) ;
+    backdrop-filter: blur(9px);
+    color: white;
+    border-radius: 14px ;
+    padding: 30px 40px ;
+    
+
+
+
+}
+
+.container h1 {
+    text-align: center;
+    font-size: 39px ;
+    font-weight: 600 ;
+    padding-bottom: 26px ;
+
+
+}
+.social-login {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px ;
+}
+
+.google-btn , .apple-btn {
+    width: 48% ;
+    height: 45px ;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 40px;
+    box-shadow: 0 0 10px  rgba(0, 0, 0, .2);
+    cursor: pointer;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 500;
+    transition: all .4s ease-in-out;
+    line-height: 1;
+
+
+}
+
+.apple-btn:hover , .google-btn:hover {
+    transform: scale(1.05);
+}
+
+.google-btn i ,.apple-btn i {
+    font-size: 24px;
+    margin-right: 8px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+
+.container .Form-inputs input {
+     position: relative;
+    width: 100% ;
+    height:50px ;
+    margin: 20px 0 ;
+
+
+
+}
+
+
+.Form-inputs input  {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: 4px solid rgba(255, 255, 255, .2);
+    border-radius: 40px; 
+    font-size: 16px;
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+
+}
+
+.Form-inputs input::placeholder {
+    color: #fff;
+
+}
+
+
+svg{
+    position: absolute;
+    right: 1cm ;
+    top: 0.1 0cm  ;
+    bottom: ;
+    transform: translate(-50%);
+    font-size: large;
+}
+
+.container .btn {
+    width: 100%;
+    height: 45px;
+    border: none;
+    outline: none;
+    background: #fff;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    color: black;
+    font-weight: 550;
+    transition: all .4s ease-in-out;
+
+
+}
+
+.container .btn:hover {
+    transform: scale(1.05);
+}
+
+
+
+.login-link  p a {
+
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+
+
+}
+
+
+    .login-link  p a:hover {
+
+        text-decoration: underline;
+
+    }
+
+
+
+
+.login-link {
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
